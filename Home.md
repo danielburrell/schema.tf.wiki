@@ -6,9 +6,10 @@ Gets the time the latest schema was published. This value can then be used as pa
 - Notes the fact that an attempt to fetch the schema was made to the audit log (time, outcome)
 - Gets the schema 
   - If changes exist:
-     - write the time this was discovered
+     - write the schema itself to s3
+     - write the time this was discovered to dynamo db
+     - write the file reference
      - write the new latestSchemaTime for future calls
-     - write the schema itself
      - trigger the Delta Analysis.
      - writes the fact that this was discovered by schematf (for example other schemas may have been imported)
      - date this entry was added to the database (different to the discovery time again because discovery is not writing and some entries may have been imported at a certain time)
