@@ -31,3 +31,7 @@ Gets the time the latest schema was published. This value can then be used as pa
 
 - void getSchema()
   gets the latest known schema locally.
+
+
+Let people write bullshit comments on the schema if they want to, leave this to "discuss" or some such thing.
+Let the cacheing layer of aws deal with the cacheing of results.
