@@ -34,4 +34,4 @@ Gets the time the latest schema was published. This value can then be used as pa
 
 
 Let people write bullshit comments on the schema if they want to, leave this to "discuss" or some such thing.
-Let the cacheing layer of aws deal with the cacheing of results.
+Let the cacheing layer of aws deal with the cacheing of results - this is probably cloudfront and it will probably only work if you have a proper restful api.
